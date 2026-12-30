@@ -1,20 +1,16 @@
-# Visit Logger
+# React + Vite
 
-This is my second task for the Alightway Solutions trial.
+This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
-In this task, I'll be working on a small visitor tracking system using Google Apps Script and Google Sheets.
+Currently, two official plugins are available:
 
-The main idea is to keep a record of people visiting the website and understand where the visitors are coming from.
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-Things I'll be working on:
+## React Compiler
 
-- Saving the date and time of each visit.
-- Recording the page URL and referrer.
-- Collecting browser and screen size details.
-- Tracking UTM parameters.
-- Checking whether the visitor is a bot or a normal user.
-- Saving form submissions separately.
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-I'll update this folder as I work on the task.
+## Expanding the Oxlint configuration
 
-**Status:** Not started yet.
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
